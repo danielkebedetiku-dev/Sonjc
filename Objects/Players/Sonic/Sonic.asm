@@ -69,7 +69,7 @@ Sonic_Init:										; Routine 0
 		move.l	#makeLongBW(48/2,48/2,priority_2),height_pixels(a0)		; set height, width and priority
 		move.b	#bit2mask(render_flags.level),render_flags(a0)			; use screen coordinates
 		clr.b	character_id(a0)						; PlayerID_Sonic
-		move.w	#C00,Max_speed-Max_speed(a4)
+		move.w	#$00,Max_speed-Max_speed(a4)
 		move.w	#$38,Acceleration-Max_speed(a4)
 		move.w	#$C0,Deceleration-Max_speed(a4)
 		tst.b	(Last_star_post_hit).w
